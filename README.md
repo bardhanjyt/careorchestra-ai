@@ -118,7 +118,7 @@ careorchestra-ai-gateway/
 ├── .gitignore
 ├── .gitattributes
 ├── docs/
-│   └── 03_CareOrchestra_Principal_AI_Architecture_Monograph.pdf
+│   └── CareOrchestra_Principal_AI_Architect.pdf
 └── diagrams/
     └── README.md   # Companion architecture diagrams index (8 diagrams)
 ```
