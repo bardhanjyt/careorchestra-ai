@@ -1,0 +1,12 @@
+PORTFOLIO ARCHITECTURE DOCUMENTATION LICENSE (CC-BY-NC-4.0)
+
+Copyright (c) 2026 Jyotirmoy Bardhan
+
+This repository contains anonymized, NDA-safe enterprise architecture documentation,
+decision records, and conceptual reference patterns authored by Jyotirmoy Bardhan.
+
+- All client names, tenant identifiers, and sensitive operational data have been
+  anonymized ("CareOrchestra").
+- Zero proprietary client source code, credentials, or PHI is included.
+- You may share and reference this architecture documentation with attribution for
+  non-commercial evaluation and technical review purposes.
